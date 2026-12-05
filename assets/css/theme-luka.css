@@ -365,7 +365,7 @@ body.theme-luka .section-body p {
   margin: 0 0 14px;
 }
 
-body.theme-luka #about .section-body > p:first-child {
+body.theme-luka #about .section-body > p {
   text-align: justify;
   text-wrap: pretty;
   hyphens: auto;
