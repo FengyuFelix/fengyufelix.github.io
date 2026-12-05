@@ -365,6 +365,17 @@ body.theme-luka .section-body p {
   margin: 0 0 14px;
 }
 
+body.theme-luka #about .section-body > p:first-child {
+  text-align: justify;
+  text-wrap: pretty;
+  hyphens: auto;
+}
+
+body.theme-luka #about .section-body > p a[href^="mailto:"] {
+  overflow-wrap: anywhere;
+  hyphens: none;
+}
+
 body.theme-luka .section-body a {
   text-decoration: underline;
   text-decoration-color: transparent;
